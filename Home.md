@@ -43,10 +43,10 @@ The BASIC language contains all the usual BASIC features, subroutines, local and
 conditional statements, loops and so on. (No GOTO!) Your host program can directly call subroutines, read
 and write global variables, provide methods implemented in Java to be called from BASIC code.
 
-The interpreter can safely be integrated to applications as the BASIC programs can not access
+The interpreter can safely be integrated into applications as the BASIC programs cannot access
 arbitrary objects and call Java methods at their will and there are other features that help
-controlling the scripts in the application. The language is a "no freak out" language, so you
+to control the scripts in the application. The language is a "no freak out" language, so you
 can put the programming possibility into the hands of users who would not ever touch Python, Groovy
 or some other programming language. 
 
-[Documentation](index.md)
+[Documentation](index)
