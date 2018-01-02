@@ -21,11 +21,11 @@ programming tutorial
 
 ## advanced
 
-These documents will give you more detail into the topics, like embedding the interpreter
+These documents will give you more detail on the topics, like embedding the interpreter
 into a host application, writing hook classes that use the service programming interface
 of the interpreter and so on.
 
-* [Index of the advanced topics](advanced/index)
+* [Index of the advanced topics](advanced/advanced)
 
 * [How to extend ScriptBasic for Java with external Java Methods](advanced/extend)
 
