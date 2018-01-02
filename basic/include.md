@@ -15,4 +15,4 @@ When a host application allows the codes to include other BASIC programs it
 is possible to provide the souce code through some reading constructs that
 reach BASIC programs only in certain directories, or read from database
 or from any character source. For more information on this
-you can read ["Source Reading"](../advanced/sourceReading.md).
+you can read ["Source Reading"](../advanced/sourceReading).

@@ -1,6 +1,6 @@
 # What is ScriptBasic for Java
 
-ScriptBasic for Java is a scripting implementation of the classic [basic](./basic.md) language.
+ScriptBasic for Java is a scripting implementation of the classic [basic](./basic) language.
 Using this interpreter you can extend you application with BASIC scripting possibilities. There are many
 scripting languages that can be embedded into Java application. Different languages have different
 capabilities and different target users' group. ScriptBasic for Java targets the applications that are

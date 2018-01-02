@@ -4,28 +4,28 @@ The language implemented byScriptBasic for Java is a simple BASIC language.
 There are only a very few commands implemented
 to keep the language simple, easy to learn. The following commands are implemented:
 
-* [Variable assignment](./basic/let.md), `LET` and expression with operators
+* [Variable assignment](./basic/let), `LET` and expression with operators
 
-* `IF`/`THEN`/`ELSEIF`/`ELSE`/`ENDIF` [conditional commands](./basic/if.md)
+* `IF`/`THEN`/`ELSEIF`/`ELSE`/`ENDIF` [conditional commands](./basic/if)
 
-* `SUB`/`CALL`/`RETURN` [subroutine and call](./basic/sub.md) using formal arguments and local variables
+* `SUB`/`CALL`/`RETURN` [subroutine and call](./basic/sub) using formal arguments and local variables
 
-* `FOR`/`TO`/`STEP`/`NEXT` [loop](./basic/for.md), using integer or float loop variable.
+* `FOR`/`TO`/`STEP`/`NEXT` [loop](./basic/for), using integer or float loop variable.
   Default step is 1. Checked at the start of the loop.
 
-* `WHILE`/`WEND` [loop](./basic/while.md)
+* `WHILE`/`WEND` [loop](./basic/while)
 
-* `GOTO` [goto statement](./basic/goto.md)
+* `GOTO` [goto statement](./basic/goto)
 
-* `PRINT` command to [send output](./basic/print.md) to the standard output stream
+* `PRINT` command to [send output](./basic/print) to the standard output stream
 
-* `GLOBAL`/`LOCAL` [variable declaration](./basic/global.md)
+* `GLOBAL`/`LOCAL` [variable declaration](./basic/global)
 
-* `USE`/`METHOD` [declaration](./basic/method.md) to use Java methods and objects from the BASIC code
+* `USE`/`METHOD` [declaration](./basic/method) to use Java methods and objects from the BASIC code
 
-* `INCLUDE` / `IMPORT` [to include](basic/include.md) basic code into the program
+* `INCLUDE` / `IMPORT` [to include](basic/include) basic code into the program
 
-* 'SENTENCE' [to define DSL sentences](basic/sentence.md)
+* 'SENTENCE' [to define DSL sentences](basic/sentence)
 
 The operators implemented in the language are
 
@@ -58,8 +58,8 @@ The operators have the usual precedences, as listed at the end of the lines abov
 change the order of the evaluation of the operations. You can also use the parenthesis to call declared Java methods and to call
 BASIC defined subroutines.
 
-[Arrays](./basic/arrays.md) can be accessed using the `[` and `]` brackets. Multidimensional array indices are separated by `,` comma. There is
+[Arrays](./basic/arrays) can be accessed using the `[` and `]` brackets. Multidimensional array indices are separated by `,` comma. There is
 no array of arrays.
 
-[File handling](./basic/file.md) is available via an extension class. This extension class is not loaded by default. The
+[File handling](./basic/file) is available via an extension class. This extension class is not loaded by default. The
 embedding application should register this extension class. The command line version does register this class.

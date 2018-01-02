@@ -170,7 +170,7 @@ just returns a constant value. Actually this is how `undef()` is implemented. Ot
 `Math` to denote that they perform mathematical functions.
 
 When an instance of ScriptBasic is running the interpreter reads the configuration file `sb4j.properties` as
-described in [chapter configuration](../configure.md). This configuration file may level the classifications
+described in [chapter configuration](../configure). This configuration file may level the classifications
 as allowed and denied and based on that the ScriptBasic runtime can decide if a method is available for the BASIC
 program or not.
 
@@ -245,7 +245,7 @@ converted by the interpreter when the array element is used in an expression in 
 from returning a primitive value, which will be converted when the method returns. In this case the array in the
 BASIC program will contain Java objects and the conversion will happen only later when the value is used.
 
-For more information please look at the documentation of [BasicArray](BasicArray.md)
+For more information please look at the documentation of [BasicArray](BasicArray)
 
 
 

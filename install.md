@@ -67,13 +67,13 @@ Place the JAR file on the classpath and use the native interface
         engine.eval("print \"hello world\"");
 ```
 
-to evaluate some BASIC. [... more on the native api](./advanced/nativeapi.md).
+to evaluate some BASIC. [... more on the native api](./advanced/nativeapi).
 
 SB4J is compliant with the [JSR-223](http://www.jcp.org/en/jsr/detail?id=223) standard. If you use this
 interface to integrate ScriptBasic into your application you need know know anything that is specific to
 jScriptBasic. All you have to do it copy the JAR file to a location so that the Java class loader will
 find it. After that start up your application and the JRE will load ScriptBasic automatically using the
-standard [ServiceLoader](http://docs.oracle.com/javase/7/docs/api/java/util/ServiceLoader.md) interface.
+standard [ServiceLoader](http://docs.oracle.com/javase/7/docs/api/java/util/ServiceLoader) interface.
 
 To get a fast track to integrate jScriptBasic into an application you can have a look at the source code
 that implements the command line version of the interpreter and embeds the interpreter into a 'main' class.
@@ -127,12 +127,12 @@ add the JAR file to the build process. If you use maven use the following depend
 ```
  
 At the moment the latest release is `1.0.0-SNAPSHOT`. For the actual state of the different releases
-have a look at the page [releases](./releases.md).
+have a look at the page [releases](./releases).
 
-Starting on the [page](./advanced/jsr223tutorial.md) you will find a detailed tutorial on how to embed ScriptBasic for Java using the
+Starting on the [page](./advanced/jsr223tutorial) you will find a detailed tutorial on how to embed ScriptBasic for Java using the
 JSR223 standard interface.
  
 ## Advanced
  
 The advanced use of ScriptBasic for Java invoking the special functionality that are not available through
-the JSR223 standard interface are detailed in a series of separate [pages here](./advanced/index.md).
+the JSR223 standard interface are detailed in a series of separate [pages here](./advanced/index).
