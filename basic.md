@@ -58,8 +58,8 @@ The operators have the usual precedences, as listed at the end of the lines abov
 change the order of the evaluation of the operations. You can also use the parenthesis to call declared Java methods and to call
 BASIC defined subroutines.
 
-[Arrays](./basic/arrays) can be accessed using the `[` and `]` brackets. Multidimensional array indices are separated by `,` comma. There is
+[Arrays](arrays) can be accessed using the `[` and `]` brackets. Multidimensional array indices are separated by `,` comma. There is
 no array of arrays.
 
-[File handling](./basic/file) is available via an extension class. This extension class is not loaded by default. The
+[File handling](file) is available via an extension class. This extension class is not loaded by default. The
 embedding application should register this extension class. The command line version does register this class.
