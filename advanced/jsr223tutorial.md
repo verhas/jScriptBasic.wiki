@@ -12,7 +12,7 @@ some other scripting language.
 To use anz scripting language you have to have the implementation of the interpreter.
 In case of ScriptBasic for Java it is the `jscriptbasic-x.y.z.jar` file. 
 Since the interfaces defined in JSR223 are included in the standard JDK the interpreter implementation is not a 
-compilation time dependency. You can compile any program that wants to use some JSR223 compliant interpreter without
+compilation time dependency. You can compile any progra  m that wants to use some JSR223 compliant interpreter without
 the actual implementation of it. When you run your code, however, the jar file should be included into the classpath.
 
 When you need the interpreter during run time your code has to get an instance of the `javax.script.ScriptEngineManager`
