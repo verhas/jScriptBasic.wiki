@@ -27,7 +27,7 @@ of the interpreter and so on.
 
 * [Index of the advanced topics](advanced/advanced)
 
-* [How to extend ScriptBasic for Java with external Java Methods](advanced/extend)
+* [How to extend ScriptBasic for Java with external Java Methods](extend)
 
 * [How to embed the interpreter as s standard scripting engine](advanced/jsr223tutorial)
 This should quite standard as defined by the standard JSR223, but here it is. The extra
