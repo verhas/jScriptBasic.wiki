@@ -3,7 +3,7 @@
 This document describes the history of ScriptBasic listing the different releases and the release notes for each of them.
 
 ScriptBasic for Java is a language and an implementation at the same time. This way there is no separate language and
-implementation version. The language does not live without the implementation and there is no formal defintion for the
+implementation version. The language does not live without the implementation and there is no formal definition for the
 language (even though the language itself is very simple).
 
 The version structure of the interpreter has three levels and follow the usual maven suggested version structure. The version
@@ -23,4 +23,7 @@ The first release in 2012
 
 
 ## 1.0.5-SNAPSHOT
-Version that supports Java 9. 
+The version that supports Java 9.
+
+## 2.0.0
+planned release that supports DSL construct `sentence` command
