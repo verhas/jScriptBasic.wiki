@@ -4,28 +4,28 @@ The language implemented byScriptBasic for Java is a simple BASIC language.
 There are only a very few commands implemented
 to keep the language simple, easy to learn. The following commands are implemented:
 
-* [Variable assignment](./basic/let), `LET` and expression with operators
+* [Variable assignment](let), `LET` and expression with operators
 
-* `IF`/`THEN`/`ELSEIF`/`ELSE`/`ENDIF` [conditional commands](./basic/if)
+* `IF`/`THEN`/`ELSEIF`/`ELSE`/`ENDIF` [conditional commands](if)
 
-* `SUB`/`CALL`/`RETURN` [subroutine and call](./basic/sub) using formal arguments and local variables
+* `SUB`/`CALL`/`RETURN` [subroutine and call](sub) using formal arguments and local variables
 
-* `FOR`/`TO`/`STEP`/`NEXT` [loop](./basic/for), using integer or float loop variable.
+* `FOR`/`TO`/`STEP`/`NEXT` [loop](for), using integer or float loop variable.
   Default step is 1. Checked at the start of the loop.
 
-* `WHILE`/`WEND` [loop](./basic/while)
+* `WHILE`/`WEND` [loop](while)
 
-* `GOTO` [goto statement](./basic/goto)
+* `GOTO` [goto statement](goto)
 
-* `PRINT` command to [send output](./basic/print) to the standard output stream
+* `PRINT` command to [send output](print) to the standard output stream
 
-* `GLOBAL`/`LOCAL` [variable declaration](./basic/global)
+* `GLOBAL`/`LOCAL` [variable declaration](global)
 
-* `USE`/`METHOD` [declaration](./basic/method) to use Java methods and objects from the BASIC code
+* `USE`/`METHOD` [declaration](method) to use Java methods and objects from the BASIC code
 
-* `INCLUDE` / `IMPORT` [to include](basic/include) basic code into the program
+* `INCLUDE` / `IMPORT` [to include](include) basic code into the program
 
-* 'SENTENCE' [to define DSL sentences](basic/sentence)
+* 'SENTENCE' [to define DSL sentences](sentence)
 
 The operators implemented in the language are
 
