@@ -12,7 +12,7 @@ The configuration file is a standard `.properties` file. The following sections 
 different keys and values that can be used to configure ScriptBasic for Java and the provided
 interpreter hook class. Hook classes provided by third parties may also access the configuration
 file. Their use may vary and should be looked up in the documentation of third parties. The last section
-of this documentation provides guidelines that third parties should follow regarding the naming
+of this document provides guidelines that third parties should follow regarding the naming
 of their configuration keys.
 
 ## Array size limit
@@ -48,7 +48,7 @@ The default mode is `insecure=false`.
 Hook classes have to be configured. By default ScriptBasic for Java does not load, instantiate and
 chain such classes into the interpreter. The hook classes should be configured in strict order
 using the keys `hook.0`, `hook.1`, ..., `hook.n`. The numbers should start with zero and
-should be continous. If there is `hook.i` but there is no `hook.(i+1)` then all possible existing
+should be continuous. If there is `hook.i` but there is no `hook.(i+1)` then all possible existing
 `hook.j` configurations for all j > i will be ignored.
 
 The hook class configured in `hook.0` will be instantiated and loaded first, `hook.2` the second
@@ -71,8 +71,7 @@ in the BASIC program using the commands `USE` and `METHOD` or from the embedding
 ScriptBasic for Java static method
 `sb.registerFunctions(Class<?>, Interpreter)`. where `sb` is a ScriptBasic engine.
 
-If you want to secure your application denying the right from the users to execute Java method callbacks from
-from their BASIC programs you can switch off the commands `USE` and `METHOD` using the configuration key
+If you want to secure your application denying the right from the users to execute Java method callbacks from their BASIC programs you can switch off the commands `USE` and `METHOD` using the configuration key
 `RunLimitHook.allowJavaMethods`. The value of this key has to be `false` to switch off these commands and the
 `RunLimitHook` interpreter hook class has to be configured. If the configuration file contains the lines
 
@@ -83,7 +82,7 @@ RunLimitHook.allowJavaMethods=false
  
 the BASIC program will not be able to execute the `USE` and `METHOD` commands. When a BASIC program contains
 any of those commands with this configuration the hook class will throw runtime exception and this will stop the execution
-of the interpreter with error. Since these 
+of the interpreter with an error. Since these 
 
 Even if you totally deny the BASIC program to define methods, you can still provide static methods for the application
 from Java programmatically. As a matter of fact, ScriptBasic for Java itself provides some methods for the
@@ -99,16 +98,15 @@ deny(com.scriptbasic.classification.Constant)=1
 
 The methods are registered by the static method 
 `com.scriptbasic.utility.MethodRegisterUtility.registerFunctions(Class<?>, Interpreter)`.
-This method looks up all the methods in the class passed as first argument and registers those that are annotated using
+This method looks up all the methods in the class passed as the first argument and registers those that are annotated using
 the annotation interface `com.scriptbasic.Function`. This annotation makes it possible to classify the individual
 methods to be registered using Java classes. The methods presented in the class `com.scriptbasic.utility.RuntimeUtility`
-are classified with the above three classes. Setting their `deny` value to 1 makes them forbidden to be registered
+are classified using the above three classes. Setting their `deny` value to 1 makes them forbidden to be registered
 and thus the BASIC programs will not see these as functions.
 
 The annotation may specify one or more classes that classify a method. The configuration file specifies `deny` and `allow`
 values for these classes. The `deny` values are treated as negative values, the `allow` values are treated as
-positive values. These values are summed up for all the classes that a method is classified with. If the value is non negative
-then the method is allowed to be registered for the BASIC programs, otherwise not.
+positive values. These values are summed up for all the classes that a method is classified with. If the value is non-negative then the method is allowed to be registered for the BASIC programs, otherwise not.
 
 For example a method `dummy()` may be classified with three different classes `com.scriptbasic.classification.System`,
 `com.scriptbasic.classification.Math` and `com.scriptbasic.classification.Constant`. (Note that there is no
@@ -120,9 +118,9 @@ allow(com.scriptbasic.classification.Math)=2
 deny(com.scriptbasic.classification.Constant)=1
 ```
 
-then the method `dummy()` will be registered, since `-1+2-1` is zero. The name of any class in the configuraiton file,
-including the classification classes should be qualified with FQN. Any class can be a classification class, that is
-available on the classpath during compile and run time.
+then the method `dummy()` will be registered, since `-1+2-1` is zero. The name of any class in the configuration file,
+including the classification classes, should be qualified with FQN. Any class can be a classification class, that is
+available on the classpath during compile and runtime.
  
 ## Hook Classes Naming
 
