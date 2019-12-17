@@ -1,8 +1,8 @@
 # The BASIC language interpreted by ScriptBasic for Java
 
-The language implemented byScriptBasic for Java is a simple BASIC language.
-There are only a very few commands implemented
-to keep the language simple, easy to learn. The following commands are implemented:
+The language implemented byScriptBasic for Java is a simple BASIC language. There are only a very few commands implemented to keep the language simple, easy to learn. Each command starts on a new line, and after version 2.0.1 you can also use the `:` character to put multiple commands on a single line.
+
+The following commands are implemented:
 
 * [Variable assignment](let), `LET` and expression with operators
 
