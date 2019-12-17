@@ -11,7 +11,7 @@ to keep the language simple, easy to learn. The following commands are implement
 * `SUB`/`CALL`/`RETURN` [subroutine and call](sub) using formal arguments and local variables
 
 * `FOR`/`TO`/`STEP`/`NEXT` [loop](for), using integer or float loop variable.
-  Default step is 1. Checked at the start of the loop.
+  The default step is 1. Checked at the start of the loop.
 
 * `WHILE`/`WEND` [loop](while)
 
@@ -62,4 +62,4 @@ BASIC defined subroutines.
 no array of arrays.
 
 [File handling](file) is available via an extension class. This extension class is not loaded by default. The
-embedding application should register this extension class. The command line version does register this class.
+embedding application should register this extension class. The command-line version does register this class.
