@@ -25,7 +25,7 @@ The following commands are implemented:
 
 * `INCLUDE` / `IMPORT` [to include](include) basic code into the program
 
-* 'SENTENCE' [to define DSL sentences](sentence)
+* `SENTENCE` [to define DSL sentences](sentence)
 
 The operators implemented in the language are
 
