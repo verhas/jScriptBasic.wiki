@@ -16,7 +16,7 @@ script language interpreter.
 
 PUT IT ON THE CLASSPATH!!!
 
-### LONG
+### LONG
 
 Check that the Java runtime environment (JRE) is installed on your system.
 To do that you can execute the command
