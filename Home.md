@@ -23,7 +23,7 @@ To embed the interpreter into your application you need to use SB4J as a depende
   <dependency>
     <groupId>com.scriptbasic</groupId>
     <artifactId>jscriptbasic</artifactId>
-    <version>1.0.5</version>
+    <version>2.1.1</version>
   </dependency>
 ``` 
 
@@ -32,7 +32,7 @@ and then use the JSR223 defined scripting interface or use the ScriptBasic nativ
 The simplest way is to
 
 ```
-     ScriptBasic.getEngine().eval("PRINT \"hello world\"");
+     ScriptBasic.engine().eval("PRINT \"hello world\"");
 ```
 
 get an execution engine and `eval()` the program source. There are other possibilities. You can
