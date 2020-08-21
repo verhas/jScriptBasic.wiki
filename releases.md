@@ -22,8 +22,14 @@ The first release in 2012
 ## 1.0.4
 
 
-## 1.0.5-SNAPSHOT
+## 1.0.5
 The version that supports Java 9.
 
 ## 2.0.0
-planned release that supports DSL construct `sentence` command
+release that supports DSL construct `sentence` command
+
+## 2.1.0
+this release has a lot of modifications that make ScriptBasic more compatible with real basic
+
+## 2.1.1
+release with a little bug fix that fix does not work actually

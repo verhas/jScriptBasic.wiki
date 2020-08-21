@@ -45,7 +45,7 @@ where `x.y.z` is the version of the interpreter and is part of the file name of 
 distribution. For the hello world example on the development server I execute
  
 ```
-java -jar target/jscriptbasic-1.0.0-SNAPSHOT.jar src/test/basic/hello.sb
+java -jar target/jscriptbasic-2.1.1.jar src/test/basic/hello.sb
 ``` 
 
 which will print `hello`.
@@ -63,7 +63,7 @@ use the ScriptBasic for Java native interface.
 Place the JAR file on the classpath and use the native interface
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("print \"hello world\"");
 ```
 
@@ -122,11 +122,11 @@ add the JAR file to the build process. If you use maven use the following depend
 <dependency>
 	<groupId>com.scriptbasic</groupId>
 	<artifactId>jscriptbasic</artifactId>
-	<version>1.0.0</version>
+	<version>2.1.1</version>
 </dependency>
 ```
  
-At the moment the latest release is `1.0.0-SNAPSHOT`. For the actual state of the different releases
+At the moment the latest release is `2.1.1`. For the actual state of the different releases
 have a look at the page [releases](./releases).
 
 Starting on the [page](./advanced/jsr223tutorial) you will find a detailed tutorial on how to embed ScriptBasic for Java using the

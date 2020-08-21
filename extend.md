@@ -210,7 +210,7 @@ The Java test code you can find in the test directory that test this feature con
 lines:
  
 ```
-ScriptBasic engine = ScriptBasic.getEngine();
+ScriptBasic engine = ScriptBasic.engine();
 engine.registerExtension(TestExtensionClass.class);
 engine.load("Sub aPie\nreturn javaFunction()\nEndSub\n");
 engine.execute();

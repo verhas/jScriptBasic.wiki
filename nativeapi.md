@@ -80,7 +80,7 @@ arguments and getting return values.
  The simplest ever use of the ScriptBasic for Java native API is to execute a script that is available in a string:
 
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("print \"hello world\"");
 ``` 
 
@@ -91,7 +91,7 @@ arguments and getting return values.
  and redirect the standard output of the program to there:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         engine.eval("print \"hello world\"");
@@ -104,7 +104,7 @@ arguments and getting return values.
  program from a `java.io.Reader`:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         StringReader sr = new StringReader("print \"hello world\"");
@@ -116,7 +116,7 @@ arguments and getting return values.
  or from a `java.io.File`:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         File file = new File(getClass().getResource("hello.bas").getFile());
@@ -154,7 +154,7 @@ the BASIC interpreter into your application.
 To specify the directories where the files are use the following piece of code:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         String path = new File(getClass().getResource("hello.bas").getFile())
@@ -169,7 +169,7 @@ directory as a one element source path. Since the second parameter to `eval(Stri
  in this case is variable argument, you can use there `String[]` array, or simply as many `String` parameters as you like:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("include.bas", ".", "..", "/usr/include/scriptbasic");
 ```
  
@@ -177,7 +177,7 @@ The second possibility is to provide a `SourcePath` object. The following sample
 shows you a very simple use of this approach:
 
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         String path = new File(getClass().getResource("hello.bas").getFile())
@@ -204,7 +204,7 @@ code because the file may include other BASIC files. The sample code that does
 this is the following:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         SourceProvider provider = new SourceProvider() {
@@ -255,7 +255,7 @@ this is the following:
  for the script exactly as it was set by some BASIC code. To do so the following sample can be used:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         StringWriter sw = new StringWriter(10);
         engine.setOutput(sw);
         engine.setVariable("a", 13);
@@ -299,7 +299,7 @@ in Java.
 After the code was executed you are able to query the values of the global variables:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("a = \"hello world\"");
         String a = (String) engine.getVariable("a");
         assertEquals("hello world", a);
@@ -321,7 +321,7 @@ After the code was executed you are able to query the values of the global varia
  the execution of the code programmatically:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("a = \"hello world\"\nb=13");
         String varnames = "";
         for (String varname : engine.getVariablesIterator()) {
@@ -355,7 +355,7 @@ After the code was executed you are able to query the values of the global varia
  To call a subroutine you have to know the name of the subroutine and you should call the method `call()`:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("sub applePie\nglobal a\na = \"hello world\"\nEndSub");
         String a = (String) engine.getVariable("a");
         assertNull(a);
@@ -368,7 +368,7 @@ After the code was executed you are able to query the values of the global varia
   The next example shows how to pass arguments and how to get the return value:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("sub applePie(b)\nglobal a\na = b\nreturn 6\nEndSub");
         String a = (String) engine.getVariable("a");
         assertNull(a);
@@ -386,7 +386,7 @@ expects you should call the method `getNumberOfArguments(String name)` with the 
 To get all the subroutines the BASIC program defines you should call the method `getSubroutineNames()`:
  
 ```
-        ScriptBasic engine = ScriptBasic.getEngine();
+        ScriptBasic engine = ScriptBasic.engine();
         engine.eval("sub applePie(b)\nEndSub\nsub anotherSubroutine\nEndSub\n");
         int i = 0;
         for (@SuppressWarnings("unused")
